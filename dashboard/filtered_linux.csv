@@ -64474,3 +64474,15 @@ a244c599f08a5227e92bd027c484f8533b4a6cb7,2026-12-12 04:35:50 +0100,linux-rv64ima
 1f5352f93ece9e10ce9f0dae58573e08295abed8,2026-12-13 12:08:46 +0100,linux-rv64gcv lp64d medlow multilib -gcc,linux,rv64gcv lp64d medlow multilib ,gcc,14,29
 1f5352f93ece9e10ce9f0dae58573e08295abed8,2026-12-13 12:08:46 +0100,linux-rv64gcv_zvbb_zvbc_zvkg_zvkn_zvknc_zvkned_zvkng_zvknha_zvknhb_zvks_zvksc_zvksed_zvksg_zvksh_zvkt lp64d medlow multilib -gcc,linux,rv64gcv_zvbb_zvbc_zvkg_zvkn_zvknc_zvkned_zvkng_zvknha_zvknhb_zvks_zvksc_zvksed_zvksg_zvksh_zvkt lp64d medlow multilib ,gcc,53,84
 1f5352f93ece9e10ce9f0dae58573e08295abed8,2026-12-13 12:08:46 +0100,linux-rv64imafdcv_zicond_zawrs_zbc_zvkng_zvksg_zvbb_zvbc_zicsr_zba_zbb_zbs_zicbom_zicbop_zicboz_zfhmin_zkt lp64d medlow multilib -gcc,linux,rv64imafdcv_zicond_zawrs_zbc_zvkng_zvksg_zvbb_zvbc_zicsr_zba_zbb_zbs_zicbom_zicbop_zicboz_zfhmin_zkt lp64d medlow multilib ,gcc,14,29
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve32f lp64d medlow multilib -g++,linux,rv64gcv_zve32f lp64d medlow multilib ,g++,2,4
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve64d lp64d medlow multilib -g++,linux,rv64gcv_zve64d lp64d medlow multilib ,g++,2,4
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve32f lp64d medlow multilib -gfortran,linux,rv64gcv_zve32f lp64d medlow multilib ,gfortran,4,17
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve64d lp64d medlow multilib -gfortran,linux,rv64gcv_zve64d lp64d medlow multilib ,gfortran,4,17
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve32f lp64d medlow multilib -gcc,linux,rv64gcv_zve32f lp64d medlow multilib ,gcc,14,29
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv64gcv_zve64d lp64d medlow multilib -gcc,linux,rv64gcv_zve64d lp64d medlow multilib ,gcc,14,29
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve32f ilp32d medlow multilib -g++,linux,rv32gcv_zve32f ilp32d medlow multilib ,g++,5,10
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve64d ilp32d medlow multilib -g++,linux,rv32gcv_zve64d ilp32d medlow multilib ,g++,5,10
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve32f ilp32d medlow multilib -gfortran,linux,rv32gcv_zve32f ilp32d medlow multilib ,gfortran,113,126
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve64d ilp32d medlow multilib -gfortran,linux,rv32gcv_zve64d ilp32d medlow multilib ,gfortran,113,126
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve32f ilp32d medlow multilib -gcc,linux,rv32gcv_zve32f ilp32d medlow multilib ,gcc,27,97
+8e6710a1190021645bf1cc8b41e151344395340e,2026-12-14 14:12:00 +0800,linux-rv32gcv_zve64d ilp32d medlow multilib -gcc,linux,rv32gcv_zve64d ilp32d medlow multilib ,gcc,27,97
