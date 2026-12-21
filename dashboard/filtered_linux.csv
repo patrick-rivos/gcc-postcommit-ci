@@ -64546,3 +64546,6 @@ e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv32gcv
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv64gcv lp64d medlow multilib -gcc,linux,rv64gcv lp64d medlow multilib ,gcc,15,33
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv64gcv_zvbb_zvbc_zvkg_zvkn_zvknc_zvkned_zvkng_zvknha_zvknhb_zvks_zvksc_zvksed_zvksg_zvksh_zvkt lp64d medlow multilib -gcc,linux,rv64gcv_zvbb_zvbc_zvkg_zvkn_zvknc_zvkned_zvkng_zvknha_zvknhb_zvks_zvksc_zvksed_zvksg_zvksh_zvkt lp64d medlow multilib ,gcc,54,88
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv64imafdcv_zicond_zawrs_zbc_zvkng_zvksg_zvbb_zvbc_zicsr_zba_zbb_zbs_zicbom_zicbop_zicboz_zfhmin_zkt lp64d medlow multilib -gcc,linux,rv64imafdcv_zicond_zawrs_zbc_zvkng_zvksg_zvbb_zvbc_zicsr_zba_zbb_zbs_zicbom_zicbop_zicboz_zfhmin_zkt lp64d medlow multilib ,gcc,15,33
+8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -gfortran,linux,rv64gc lp64d medlow ,gfortran,4,18
+8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -gcc,linux,rv64gc lp64d medlow ,gcc,5,23
+8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -g++,linux,rv64gc lp64d medlow ,g++,1,3
