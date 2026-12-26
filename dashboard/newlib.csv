@@ -86699,3 +86699,5 @@ e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,newlib-rv32im
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,newlib-rv64imac lp64 medlow multilib -gcc,newlib,rv64imac lp64 medlow multilib ,gcc,121,1929
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,newlib-rv64imc lp64 medlow multilib -gcc,newlib,rv64imc lp64 medlow multilib ,gcc,123,1913
 e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,newlib-rv64imc_zicsr_zifencei lp64 medlow multilib -gcc,newlib,rv64imc_zicsr_zifencei lp64 medlow multilib ,gcc,123,1913
+eb3a5bc50cff199934305bdd8ae0c0c19c5990c5,2026-12-25 03:57:36 -0800,newlib-rv32gc_zba_zbb_zbc_zbs ilp32d medlow -gcc,newlib,rv32gc_zba_zbb_zbc_zbs ilp32d medlow ,gcc,160,2124
+eb3a5bc50cff199934305bdd8ae0c0c19c5990c5,2026-12-25 03:57:36 -0800,newlib-rv32gc_zba_zbb_zbc_zbs ilp32d medlow -g++,newlib,rv32gc_zba_zbb_zbc_zbs ilp32d medlow ,g++,28,991
