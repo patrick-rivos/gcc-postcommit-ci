@@ -64555,3 +64555,6 @@ e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv64ima
 45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -gcc,linux,rv64gc lp64d medlow ,gcc,62,450
 45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -g++,linux,rv64gc lp64d medlow ,g++,5,16
 45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -gfortran,linux,rv64gc lp64d medlow ,gfortran,4,16
+ddff36aee0a996a5f8b2e5c077a3da36c75e8569,2026-12-26 19:15:05 -0800,linux-rv64gc lp64d medlow -gfortran,linux,rv64gc lp64d medlow ,gfortran,4,16
+ddff36aee0a996a5f8b2e5c077a3da36c75e8569,2026-12-26 19:15:05 -0800,linux-rv64gc lp64d medlow -gcc,linux,rv64gc lp64d medlow ,gcc,62,457
+ddff36aee0a996a5f8b2e5c077a3da36c75e8569,2026-12-26 19:15:05 -0800,linux-rv64gc lp64d medlow -g++,linux,rv64gc lp64d medlow ,g++,5,16
