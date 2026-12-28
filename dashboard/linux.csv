@@ -64549,3 +64549,9 @@ e2534918cc969d7016048feddb8043bb8eb180a3,2026-12-16 22:34:01 -0500,linux-rv64ima
 8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -gfortran,linux,rv64gc lp64d medlow ,gfortran,5,20
 8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -gcc,linux,rv64gc lp64d medlow ,gcc,70,486
 8a04f686f639da27ada66790b374c9fad26f5454,2026-12-20 12:42:54 +0100,linux-rv64gc lp64d medlow -g++,linux,rv64gc lp64d medlow ,g++,5,16
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc_zba_zbb_zbc_zbs lp64d medlow -gfortran,linux,rv64gc_zba_zbb_zbc_zbs lp64d medlow ,gfortran,4,16
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc_zba_zbb_zbc_zbs lp64d medlow -gcc,linux,rv64gc_zba_zbb_zbc_zbs lp64d medlow ,gcc,61,437
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc_zba_zbb_zbc_zbs lp64d medlow -g++,linux,rv64gc_zba_zbb_zbc_zbs lp64d medlow ,g++,5,16
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -gcc,linux,rv64gc lp64d medlow ,gcc,62,450
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -g++,linux,rv64gc lp64d medlow ,g++,5,16
+45af5872c101900b42fbe23bdfa6aa999a30d935,2026-12-26 10:07:53 -0800,linux-rv64gc lp64d medlow -gfortran,linux,rv64gc lp64d medlow ,gfortran,4,16
